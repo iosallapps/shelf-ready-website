@@ -96,6 +96,7 @@ def legal_page(kind, lang, page_title, description, path):
     </main>
 
     {footer}
+    <script src="{prefix}script.js?v=20261116s" defer></script>
 </body>
 </html>
 """
