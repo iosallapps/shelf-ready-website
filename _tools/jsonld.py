@@ -11,7 +11,9 @@ SCREENS = ["phone-new", "phone-result", "phone-batch", "phone-gallery"]
 
 
 def block(*objs):
-    body = ",\n".join(json.dumps(o, ensure_ascii=False, indent=2) for o in objs)
+    # Several objects must sit in one JSON array, or the block is invalid and Google drops it.
+    data = objs[0] if len(objs) == 1 else list(objs)
+    body = json.dumps(data, ensure_ascii=False, indent=2)
     return '<script type="application/ld+json">\n' + body + "\n    </script>"
 
 
