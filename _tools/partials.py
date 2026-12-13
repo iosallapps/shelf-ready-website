@@ -7,6 +7,15 @@ and footer are identical everywhere and change in one place.
 SITE = "https://shelfreadyapp.com"
 APP_STORE_URL = "https://apps.apple.com/app/id6818769240"
 APP_ID = "6818769240"
+PROVIDER_TOKEN = "127986706"
+
+
+def store_link(path):
+    """Tracked App Store link, one campaign per page: home-en, support-en, privacy-ro, 404."""
+    lang = "ro" if path.startswith("ro/") else "en"
+    name = path.split("/")[-1].removesuffix(".html")
+    campaign = "404" if name == "404" else f"{'home' if name == 'index' else name}-{lang}"
+    return f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt={PROVIDER_TOKEN}&ct={campaign}&mt=8"
 CONTACT = "iosallapps@gmail.com"
 DEVELOPER = "Visto Apps, the brand of Darius Cirjan"
 STYLE_VERSION = "20261116t"
@@ -15,7 +24,8 @@ OG_ALT = ("An amber serum bottle and a cream jar, half on a stone block in leafy
           "clean blush background, next to the words: Take the photo. Skip the studio.")
 
 
-def header(current=""):
+def header(current="", path=None):
+    store_url = store_link(path or current or "index.html")
     def link(href, label, extra=""):
         here = ' aria-current="page"' if href == current else ""
         cls = f' class="{extra}"' if extra else ""
@@ -31,14 +41,16 @@ def header(current=""):
                 <ul class="nav">
                     {link("./#how", "How it works", "nav-wide")}
                     {link("support.html", "Support", "nav-narrow-hide")}
-                    <li><a class="nav-app" href="{APP_STORE_URL}">Get the app</a></li>
+                    <li><a class="nav-app" href="{store_url}">Get the app</a></li>
                 </ul>
             </nav>
         </div>
     </header>"""
 
 
-FOOTER = f"""<footer class="site-footer">
+def footer(path):
+    store_url = store_link(path)
+    return f"""<footer class="site-footer">
         <div class="wrap">
             <div class="footer-top">
                 <div>
@@ -53,7 +65,7 @@ FOOTER = f"""<footer class="site-footer">
                         <li><a href="support.html">Support</a></li>
                         <li><a href="privacy.html">Privacy Policy</a></li>
                         <li><a href="terms.html">Terms of Use</a></li>
-                        <li><a href="{APP_STORE_URL}">App Store</a></li>
+                        <li><a href="{store_url}">App Store</a></li>
                     </ul>
                 </nav>
             </div>

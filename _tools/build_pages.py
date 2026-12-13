@@ -70,8 +70,8 @@ def legal_page(kind, lang, page_title, description, path):
     head = partials.head(page_title, description, path, locale="ro_RO" if lang == "ro" else "en_US", alternates=alternates)
     if prefix:
         head = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)', r'\1="' + prefix, head)
-    header = partials.header()
-    footer = partials.FOOTER
+    header = partials.header(path=path)
+    footer = partials.footer(path)
     if prefix:
         header = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)(\./)?', r'\1="' + prefix, header)
         footer = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)(\./)?', r'\1="' + prefix, footer)
@@ -119,8 +119,8 @@ def main():
             page = f.read()
         page = replace_region(page, "head", partials.head(title, description, path, noindex=(name == "404.html")))
         page = replace_region(page, "ld", jsonld.hand(name, page))
-        page = replace_region(page, "header", partials.header(name))
-        page = replace_region(page, "footer", partials.FOOTER)
+        page = replace_region(page, "header", partials.header(name, name))
+        page = replace_region(page, "footer", partials.footer(name))
         if name == "404.html":
             # Served for any missing path, however deep, so every link must be root-relative.
             page = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)(\./)?', r'\1="/', page)
