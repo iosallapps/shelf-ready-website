@@ -1,0 +1,61 @@
+{
+ "ui": {
+  "lang_self": "Français",
+  "skip": "Aller au contenu",
+  "crumb_guides": "Guides",
+  "crumb_aria": "Fil d’Ariane",
+  "updated": "Mis à jour le",
+  "date": "20 décembre 2026",
+  "more": "Autres guides",
+  "read": "Lire le guide",
+  "langs_label": "Aussi en",
+  "langs_aria": "Autres langues",
+  "badge_alt": "Télécharger dans l’App Store",
+  "cta_h2": "Prends la photo. <em>Oublie le studio.</em>",
+  "cta_lede": "ShelfReady supprime l’arrière-plan sur ton iPhone et pose l’article sur un fond de studio net avec une ombre douce, à la bonne taille pour ta plateforme de vente. Rien n’est envoyé en ligne.",
+  "cta_req": "ShelfReady se télécharge gratuitement et fonctionne avec un abonnement ou un achat unique dans l’app. Pour iPhone, iOS 18 ou ultérieur.",
+  "teaser_h2": "Des guides pour <em>de plus belles photos d’annonce.</em>",
+  "teaser_lede": "Des réponses claires, étape par étape, aux questions que se posent le plus les vendeurs : supprimer un arrière-plan et faire de belles photos pour Vinted. Chaque guide commence par ce que ton iPhone sait déjà faire tout seul.",
+  "teaser_all": "Tous les guides"
+ },
+ "index": {
+  "title": "Guides ShelfReady : photos d’articles sur iPhone",
+  "description": "Guides pour tes photos d’articles sur iPhone : supprimer l’arrière-plan, détourer une photo et faire de belles photos pour Vinted, étape par étape.",
+  "h1": "Guides photo pour tes annonces",
+  "lede": "Des réponses claires, étape par étape : supprimer l’arrière-plan d’une photo sur iPhone et faire de belles photos pour Vinted. Chaque guide commence par ce que ton iPhone sait déjà faire tout seul, puis montre ce qu’apporte ShelfReady."
+ },
+ "guides": {
+  "remove-background-iphone": {
+   "slug": "supprimer-arriere-plan-photo-iphone",
+   "ct": "rmbg",
+   "title": "Supprimer l’arrière-plan d’une photo sur iPhone",
+   "description": "Supprime l’arrière-plan d’une photo sur iPhone et détoure l’article avec Photos et Fichiers, puis pose-le sur un fond blanc ou coloré bien net.",
+   "h1": "Comment supprimer l’arrière-plan d’une photo sur iPhone",
+   "card": "Détoure le sujet dans Photos, passe par Fichiers, ou pose directement l’article sur un fond net avec une ombre."
+  },
+  "vinted-photos": {
+   "slug": "faire-des-belles-photos-pour-vinted",
+   "ct": "vinted",
+   "title": "Comment faire de belles photos pour Vinted sur iPhone",
+   "description": "Comment faire de belles photos pour Vinted : lumière du jour, l’article entier d’abord, gros plans des étiquettes et défauts, et un fond net mais fidèle.",
+   "h1": "Comment faire de belles photos pour Vinted",
+   "card": "Lumière du jour, l’article entier d’abord, gros plans des étiquettes et des défauts, et un fond net."
+  }
+ },
+ "chrome": {
+  "locale": "fr_FR",
+  "nav_aria": "Menu principal",
+  "how": "Comment ça marche",
+  "guides": "Guides",
+  "support": "Aide",
+  "get_app": "Télécharger",
+  "footer_aria": "Pied de page",
+  "for_iphone": "Pour iPhone. Questions ou problèmes :",
+  "privacy_policy": "Politique de confidentialité",
+  "terms": "Conditions d’utilisation",
+  "app_store": "App Store",
+  "note": "Apple, le logo Apple, iPhone et App Store sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays et régions.",
+  "more_apps": "Plus d’apps de Visto Apps",
+  "made_by": "Créé par"
+ }
+}

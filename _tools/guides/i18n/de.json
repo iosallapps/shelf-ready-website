@@ -1,0 +1,61 @@
+{
+ "ui": {
+  "lang_self": "Deutsch",
+  "skip": "Zum Inhalt springen",
+  "crumb_guides": "Anleitungen",
+  "crumb_aria": "Brotkrumennavigation",
+  "updated": "Aktualisiert",
+  "date": "20. Dezember 2026",
+  "more": "Weitere Anleitungen",
+  "read": "Zur Anleitung",
+  "langs_label": "Auch auf",
+  "langs_aria": "Andere Sprachen",
+  "badge_alt": "Laden im App Store",
+  "cta_h2": "Foto machen. <em>Studio sparen.</em>",
+  "cta_lede": "ShelfReady entfernt den Hintergrund auf deinem iPhone und stellt den Artikel auf einen sauberen Studiohintergrund mit weichem Schatten, in der passenden Größe für deinen Marktplatz. Nichts wird hochgeladen.",
+  "cta_req": "ShelfReady kannst du kostenlos laden, die App funktioniert mit einem Abo oder einem Einmalkauf in der App. Für iPhone, ab iOS 18.",
+  "teaser_h2": "Anleitungen für <em>bessere Artikelfotos.</em>",
+  "teaser_lede": "Klare Antworten Schritt für Schritt auf das, was Verkäufer am häufigsten fragen: Hintergrund entfernen und gute Fotos für Vinted. Jede Anleitung beginnt mit dem, was dein iPhone schon von allein kann.",
+  "teaser_all": "Alle Anleitungen"
+ },
+ "index": {
+  "title": "ShelfReady Anleitungen: Artikelfotos am iPhone",
+  "description": "Anleitungen für Artikelfotos am iPhone: Hintergrund entfernen, Artikel freistellen und gute Vinted Fotos machen, Schritt für Schritt erklärt.",
+  "h1": "Anleitungen für Artikelfotos",
+  "lede": "Klare Antworten Schritt für Schritt: den Hintergrund eines Fotos am iPhone entfernen und gute Fotos für Vinted machen. Jede Anleitung beginnt mit dem, was dein iPhone schon von allein kann, und zeigt dann, was ShelfReady dazu beiträgt."
+ },
+ "guides": {
+  "remove-background-iphone": {
+   "slug": "hintergrund-entfernen-iphone",
+   "ct": "rmbg",
+   "title": "Hintergrund entfernen am iPhone: Fotos freistellen",
+   "description": "Hintergrund eines Fotos am iPhone entfernen: freistellen mit Fotos und Dateien, dann den Artikel auf einen sauberen weißen oder farbigen Grund setzen.",
+   "h1": "Hintergrund entfernen am iPhone: so stellst du Fotos frei",
+   "card": "Motiv in Fotos freistellen, Dateien nutzen oder den Artikel direkt auf einen sauberen Hintergrund mit Schatten setzen."
+  },
+  "vinted-photos": {
+   "slug": "gute-vinted-fotos-machen",
+   "ct": "vinted",
+   "title": "Gute Vinted Fotos machen: Tipps fürs iPhone",
+   "description": "Gute Vinted Fotos machen: Tageslicht, zuerst der ganze Artikel, Nahaufnahmen von Etiketten und Mängeln und ein sauberer Hintergrund, der echt bleibt.",
+   "h1": "Gute Vinted Fotos machen: die besten Tipps",
+   "card": "Tageslicht, zuerst der ganze Artikel, Nahaufnahmen von Etiketten und Mängeln und ein sauberer Hintergrund."
+  }
+ },
+ "chrome": {
+  "locale": "de_DE",
+  "nav_aria": "Hauptmenü",
+  "how": "So funktioniert’s",
+  "guides": "Anleitungen",
+  "support": "Support",
+  "get_app": "App laden",
+  "footer_aria": "Fußzeile",
+  "for_iphone": "Für iPhone. Fragen oder Probleme:",
+  "privacy_policy": "Datenschutzerklärung",
+  "terms": "Nutzungsbedingungen",
+  "app_store": "App Store",
+  "note": "Apple, das Apple Logo, iPhone und App Store sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind.",
+  "more_apps": "Weitere Apps von Visto Apps",
+  "made_by": "Gemacht von"
+ }
+}

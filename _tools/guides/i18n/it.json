@@ -1,0 +1,61 @@
+{
+ "ui": {
+  "lang_self": "Italiano",
+  "skip": "Vai al contenuto",
+  "crumb_guides": "Guide",
+  "crumb_aria": "Percorso di navigazione",
+  "updated": "Aggiornato il",
+  "date": "20 dicembre 2026",
+  "more": "Altre guide",
+  "read": "Leggi la guida",
+  "langs_label": "Disponibile anche in",
+  "langs_aria": "Altre lingue",
+  "badge_alt": "Scarica su App Store",
+  "cta_h2": "Scatta la foto. <em>Lo studio non serve.</em>",
+  "cta_lede": "ShelfReady rimuove lo sfondo sul tuo iPhone e mette l’articolo su uno sfondo da studio pulito con un’ombra morbida, nella dimensione giusta per dove vendi. Non viene caricato nulla.",
+  "cta_req": "ShelfReady si scarica gratis e funziona con un abbonamento o un acquisto singolo nell’app. Per iPhone, iOS 18 o successivo.",
+  "teaser_h2": "Guide per <em>foto di prodotto migliori.</em>",
+  "teaser_lede": "Risposte semplici, passo dopo passo, a ciò che chi vende chiede di più: rimuovere lo sfondo da una foto e fare belle foto per Vinted. Ogni guida parte da ciò che il tuo iPhone fa già da solo.",
+  "teaser_all": "Tutte le guide"
+ },
+ "index": {
+  "title": "Guide ShelfReady: foto di prodotto su iPhone",
+  "description": "Guide passo dopo passo per le foto di prodotto su iPhone: rimuovere lo sfondo da una foto e fare belle foto per vendere su Vinted.",
+  "h1": "Guide alle foto di prodotto",
+  "lede": "Risposte semplici, passo dopo passo, per rimuovere lo sfondo da una foto su iPhone e fare belle foto per Vinted. Ogni guida parte da ciò che il tuo iPhone fa già da solo, poi mostra cosa aggiunge ShelfReady."
+ },
+ "guides": {
+  "remove-background-iphone": {
+   "slug": "rimuovere-sfondo-foto-iphone",
+   "ct": "rmbg",
+   "title": "Come rimuovere lo sfondo da una foto su iPhone",
+   "description": "Rimuovi lo sfondo da una foto su iPhone con gli strumenti di Foto e File, poi metti l’oggetto su uno sfondo pulito, bianco o colorato.",
+   "h1": "Come rimuovere lo sfondo da una foto su iPhone",
+   "card": "Stacca il soggetto in Foto, usa File o metti subito l’oggetto su uno sfondo pulito con ombra."
+  },
+  "vinted-photos": {
+   "slug": "come-fare-foto-per-vinted",
+   "ct": "vinted",
+   "title": "Come fare belle foto per Vinted con iPhone",
+   "description": "Come fare belle foto per Vinted: luce del giorno, prima l’articolo intero, dettagli di etichette e difetti, e uno sfondo pulito che mostri il capo vero.",
+   "h1": "Come fare belle foto per Vinted",
+   "card": "Luce del giorno, prima l’articolo intero, dettagli di etichette e difetti, e uno sfondo pulito."
+  }
+ },
+ "chrome": {
+  "locale": "it_IT",
+  "nav_aria": "Principale",
+  "how": "Come funziona",
+  "guides": "Guide",
+  "support": "Supporto",
+  "get_app": "Scarica l’app",
+  "footer_aria": "Piè di pagina",
+  "for_iphone": "Per iPhone. Domande o problemi:",
+  "privacy_policy": "Informativa sulla privacy",
+  "terms": "Condizioni d’uso",
+  "app_store": "App Store",
+  "note": "Apple, il logo Apple, iPhone e App Store sono marchi di Apple Inc., registrati negli Stati Uniti e in altri Paesi e aree geografiche.",
+  "more_apps": "Altre app di Visto Apps",
+  "made_by": "Creato da"
+ }
+}

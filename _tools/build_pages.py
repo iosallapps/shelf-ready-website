@@ -17,6 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import partials  # noqa: E402
 import jsonld  # noqa: E402
+import guide_pages  # noqa: E402
 
 SITE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEGAL_DIR = os.path.join(SITE_DIR, "_tools", "legal")
@@ -70,8 +71,9 @@ def legal_page(kind, lang, page_title, description, path):
     head = partials.head(page_title, description, path, locale="ro_RO" if lang == "ro" else "en_US", alternates=alternates)
     if prefix:
         head = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)', r'\1="' + prefix, head)
-    header = partials.header(path=path)
-    footer = partials.footer(path)
+    guides_href = "ro/guides/" if lang == "ro" else "guides/"
+    header = partials.header(path=path, guides_href=guides_href)
+    footer = partials.footer(path, guides_href=guides_href)
     if prefix:
         header = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)(\./)?', r'\1="' + prefix, header)
         footer = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)(\./)?', r'\1="' + prefix, footer)
@@ -112,6 +114,32 @@ def replace_region(page, name, content):
     return pattern.sub(lambda m: m.group(1) + body + "\n    <!-- /build:" + name + " -->", page)
 
 
+# (path, hreflang alternates) of the pages written here or by hand; the guides add their own.
+SITEMAP = [
+    ("", []), ("support.html", []),
+    ("privacy.html", [("en", "privacy.html"), ("ro", "ro/privacy.html"), ("x-default", "privacy.html")]),
+    ("ro/privacy.html", [("en", "privacy.html"), ("ro", "ro/privacy.html"), ("x-default", "privacy.html")]),
+    ("terms.html", [("en", "terms.html"), ("ro", "ro/terms.html"), ("x-default", "terms.html")]),
+    ("ro/terms.html", [("en", "terms.html"), ("ro", "ro/terms.html"), ("x-default", "terms.html")]),
+]
+SITEMAP_LASTMOD = {"": guide_pages.GUIDE_DATE}  # the home page gained the guides block
+SITEMAP_DEFAULT_LASTMOD = "2026-11-15"
+
+
+def write_sitemap():
+    rows = []
+    for path, alternates in SITEMAP:
+        links = "".join(f'\n        <xhtml:link rel="alternate" hreflang="{l}" href="{partials.SITE}/{h}"/>' for l, h in alternates)
+        lastmod = SITEMAP_LASTMOD.get(path, SITEMAP_DEFAULT_LASTMOD)
+        rows.append(f"    <url><loc>{partials.SITE}/{path}</loc><lastmod>{lastmod}</lastmod>{links}\n    </url>")
+    rows += guide_pages.sitemap_rows()
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
+    with open(os.path.join(SITE_DIR, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write(xml)
+    print("generated sitemap.xml")
+
+
 def main():
     for name, (title, description, path) in HAND_PAGES.items():
         file = os.path.join(SITE_DIR, name)
@@ -121,6 +149,8 @@ def main():
         page = replace_region(page, "ld", jsonld.hand(name, page))
         page = replace_region(page, "header", partials.header(name, name))
         page = replace_region(page, "footer", partials.footer(name))
+        if "<!-- build:guides-teaser -->" in page:
+            page = replace_region(page, "guides-teaser", guide_pages.teaser("en"))
         if name == "404.html":
             # Served for any missing path, however deep, so every link must be root-relative.
             page = re.sub(r'(href|src)="(?!https?:|mailto:|#|/)(\./)?', r'\1="/', page)
@@ -133,8 +163,12 @@ def main():
             f.write(legal_page(kind, lang, title, description, name))
         print("generated", name)
 
+    guide_pages.write_all()
+    write_sitemap()
+    guide_pages.write_llms()
+
     problems = 0
-    for name in list(HAND_PAGES) + list(LEGAL_PAGES):
+    for name in list(HAND_PAGES) + list(LEGAL_PAGES) + list(guide_pages.PAGES) + ["sitemap.xml", "llms.txt"]:
         with open(os.path.join(SITE_DIR, name), encoding="utf-8") as f:
             text = f.read()
         for bad in FORBIDDEN:

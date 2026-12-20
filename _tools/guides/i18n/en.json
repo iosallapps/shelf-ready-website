@@ -1,0 +1,77 @@
+{
+ "ui": {
+  "lang_self": "English",
+  "skip": "Skip to content",
+  "crumb_guides": "Guides",
+  "crumb_aria": "Breadcrumb",
+  "updated": "Updated",
+  "date": "20 December 2026",
+  "more": "More guides",
+  "read": "Read the guide",
+  "langs_label": "Also in",
+  "langs_aria": "Other languages",
+  "badge_alt": "Download on the App Store",
+  "cta_h2": "Take the photo. <em>Skip the studio.</em>",
+  "cta_lede": "ShelfReady removes the background on your iPhone and sets the item on a clean studio backdrop with a soft shadow, sized for where you sell. Nothing is uploaded.",
+  "cta_req": "ShelfReady is free to download and works with a subscription or a one-time purchase in the app. For iPhone, iOS 18 or later.",
+  "teaser_h2": "Guides for <em>better listing photos.</em>",
+  "teaser_lede": "Plain, step by step answers to what sellers ask most: removing a background, shooting on white, and the photo sizes marketplaces expect. Each one starts with what your iPhone already does on its own.",
+  "teaser_all": "All guides"
+ },
+ "index": {
+  "title": "ShelfReady Guides: Product Photos on iPhone",
+  "description": "Step by step guides to product photos on iPhone: remove a background, shoot on white, and size photos for Etsy, eBay and Vinted listings.",
+  "h1": "Product photo guides",
+  "lede": "Plain, step by step answers to the questions sellers search for most. Each guide starts with what your iPhone already does on its own, then shows what ShelfReady adds."
+ },
+ "guides": {
+  "remove-background-iphone": {
+   "slug": "remove-background-iphone",
+   "ct": "rmbg",
+   "title": "How to Remove the Background From a Photo on iPhone",
+   "description": "Remove the background from a photo on iPhone with the tools built into Photos and Files, then put the item on a clean white or coloured backdrop.",
+   "h1": "How to remove the background from a photo on iPhone",
+   "card": "Lift the subject in Photos, use Files, or put the item straight onto a clean backdrop with a shadow."
+  },
+  "white-background-product-photos-iphone": {
+   "slug": "white-background-product-photos-iphone",
+   "ct": "white",
+   "title": "How to Take Product Photos on a White Background",
+   "description": "Get product photos on a clean white background with just an iPhone: how to shoot the item, and how to swap the room behind it for pure white.",
+   "h1": "How to take product photos on a white background with iPhone",
+   "card": "Shoot with window light on a plain surface, then swap the room behind the item for pure white."
+  },
+  "product-photography-iphone": {
+   "slug": "product-photography-iphone",
+   "ct": "product",
+   "title": "How to Take Product Photos With iPhone at Home",
+   "description": "Take product photos at home with your iPhone: light, background, camera settings and angles that make an item look its best in a listing.",
+   "h1": "How to take product photos with iPhone at home",
+   "card": "Light, surface, lens and angles: a simple home setup for listing photos, with no studio."
+  },
+  "etsy-photo-size": {
+   "slug": "etsy-photo-size",
+   "ct": "etsy",
+   "title": "Etsy Photo Size for Listings: What to Upload",
+   "description": "The photo size Etsy recommends for listings, why the 1 MB file size matters, how thumbnails crop, and how to save listing photos that fit on iPhone.",
+   "h1": "Etsy photo size for listings",
+   "card": "At least 2000 pixels, landscape first, under 1 MB, with room around the item for the thumbnail crop."
+  },
+  "ebay-listing-photos": {
+   "slug": "ebay-listing-photos",
+   "ct": "ebay",
+   "title": "How to Take Photos for eBay Listings on iPhone",
+   "description": "Take photos for eBay listings on iPhone: the size eBay asks for, what not to add, and how to get a clean square photo on a white background.",
+   "h1": "How to take photos for eBay listings",
+   "card": "The size eBay asks for, what to leave out, and a clean square photo of the item on white."
+  },
+  "vinted-photos": {
+   "slug": "vinted-photos",
+   "ct": "vinted",
+   "title": "How to Take Good Photos for Vinted on iPhone",
+   "description": "Take good photos for Vinted: daylight, the whole item first, close-ups of labels and flaws, and a clean background that still shows the real item.",
+   "h1": "How to take good photos for Vinted",
+   "card": "Daylight, the whole item first, close-ups of labels and flaws, and a clean background."
+  }
+ }
+}

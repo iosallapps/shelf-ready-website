@@ -1,0 +1,61 @@
+{
+ "chrome": {
+  "locale": "ro_RO",
+  "nav_aria": "Meniu principal",
+  "how": "Cum funcționează",
+  "guides": "Ghiduri",
+  "support": "Ajutor",
+  "get_app": "Descarcă",
+  "footer_aria": "Subsol",
+  "for_iphone": "Pentru iPhone. Întrebări sau probleme:",
+  "privacy_policy": "Politica de confidențialitate",
+  "terms": "Termeni de utilizare",
+  "app_store": "App Store",
+  "note": "Apple, logoul Apple, iPhone și App Store sunt mărci comerciale ale Apple Inc., înregistrate în S.U.A. și în alte țări și regiuni.",
+  "more_apps": "Mai multe aplicații Visto Apps",
+  "made_by": "Creat de",
+  "privacy_href": "ro/privacy.html",
+  "terms_href": "ro/terms.html"
+ },
+ "ui": {
+  "lang_self": "Română",
+  "skip": "Sari la conținut",
+  "crumb_guides": "Ghiduri",
+  "crumb_aria": "Navigare",
+  "updated": "Actualizat",
+  "date": "20 decembrie 2026",
+  "more": "Alte ghiduri",
+  "read": "Citește ghidul",
+  "langs_label": "Și în",
+  "langs_aria": "Alte limbi",
+  "badge_alt": "Descarcă din App Store",
+  "cta_h2": "Faci poza. <em>Fără studio.</em>",
+  "cta_lede": "ShelfReady elimină fundalul pe iPhone și așază produsul pe un fundal curat de studio, cu o umbră discretă, la dimensiunea potrivită pentru locul unde vinzi. Nimic nu este încărcat.",
+  "cta_req": "ShelfReady se descarcă gratuit și funcționează cu un abonament sau o achiziție unică în aplicație. Pentru iPhone, iOS 18 sau mai nou.",
+  "teaser_h2": "Ghiduri pentru <em>poze mai bune.</em>",
+  "teaser_lede": "Răspunsuri simple, pas cu pas.",
+  "teaser_all": "Toate ghidurile"
+ },
+ "index": {
+  "title": "Ghiduri ShelfReady: poze de produs pe iPhone",
+  "description": "Ghiduri pas cu pas pentru poze de produs pe iPhone: cum elimini fundalul unei poze și cum faci poze bune pentru anunțurile de pe Vinted.",
+  "h1": "Ghiduri pentru poze de produs",
+  "lede": "Răspunsuri simple, pas cu pas, la ce caută cel mai des cei care vând online. Fiecare ghid începe cu ce face iPhone-ul tău singur, apoi arată ce adaugă ShelfReady."
+ },
+ "guides": {
+  "remove-background-iphone": {
+   "slug": "eliminare-fundal-poza-iphone",
+   "title": "Cum elimini fundalul unei poze pe iPhone",
+   "description": "Elimină fundalul unei poze pe iPhone cu uneltele din Poze și Fișiere, apoi pune produsul pe un fundal alb sau colorat, curat, cu umbră.",
+   "h1": "Cum elimini fundalul unei poze pe iPhone",
+   "card": "Ridici subiectul în Poze, folosești Fișiere sau pui produsul direct pe un fundal curat, cu umbră."
+  },
+  "vinted-photos": {
+   "slug": "poze-pentru-vinted",
+   "title": "Cum faci poze bune pentru Vinted pe iPhone",
+   "description": "Cum faci poze bune pentru Vinted: lumină de zi, tot produsul în prima poză, detalii cu etichete și defecte, plus un fundal curat și onest.",
+   "h1": "Cum faci poze bune pentru Vinted",
+   "card": "Lumină de zi, tot produsul în prima poză, etichetele și defectele de aproape, un fundal curat."
+  }
+ }
+}

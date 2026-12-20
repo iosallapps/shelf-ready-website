@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-    <url><loc>https://shelfreadyapp.com/</loc><lastmod>2026-11-15</lastmod>
+    <url><loc>https://shelfreadyapp.com/</loc><lastmod>2026-12-20</lastmod>
     </url>
     <url><loc>https://shelfreadyapp.com/support.html</loc><lastmod>2026-11-15</lastmod>
     </url>
@@ -23,5 +23,183 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/terms.html"/>
         <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/terms.html"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/terms.html"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/guides/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/de/guides/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/es/guides/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/fr/guides/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/it/guides/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/ro/guides/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/guides/remove-background-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/hintergrund-entfernen-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/quitar-fondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/supprimer-arriere-plan-photo-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/rimuovere-sfondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/eliminare-fundal-poza-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/de/guides/hintergrund-entfernen-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/hintergrund-entfernen-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/quitar-fondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/supprimer-arriere-plan-photo-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/rimuovere-sfondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/eliminare-fundal-poza-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/es/guides/quitar-fondo-foto-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/hintergrund-entfernen-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/quitar-fondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/supprimer-arriere-plan-photo-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/rimuovere-sfondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/eliminare-fundal-poza-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/fr/guides/supprimer-arriere-plan-photo-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/hintergrund-entfernen-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/quitar-fondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/supprimer-arriere-plan-photo-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/rimuovere-sfondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/eliminare-fundal-poza-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/it/guides/rimuovere-sfondo-foto-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/hintergrund-entfernen-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/quitar-fondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/supprimer-arriere-plan-photo-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/rimuovere-sfondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/eliminare-fundal-poza-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/ro/guides/eliminare-fundal-poza-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/hintergrund-entfernen-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/quitar-fondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/supprimer-arriere-plan-photo-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/rimuovere-sfondo-foto-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/eliminare-fundal-poza-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/remove-background-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/guides/white-background-product-photos-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/white-background-product-photos-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/white-background-product-photos-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/guides/product-photography-iphone/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/product-photography-iphone/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/product-photography-iphone/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/guides/etsy-photo-size/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/etsy-photo-size/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/etsy-photo-size/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/guides/ebay-listing-photos/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/ebay-listing-photos/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/ebay-listing-photos/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/guides/vinted-photos/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/gute-vinted-fotos-machen/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/como-hacer-fotos-para-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/faire-des-belles-photos-pour-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/come-fare-foto-per-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/poze-pentru-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/de/guides/gute-vinted-fotos-machen/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/gute-vinted-fotos-machen/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/como-hacer-fotos-para-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/faire-des-belles-photos-pour-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/come-fare-foto-per-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/poze-pentru-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/es/guides/como-hacer-fotos-para-vinted/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/gute-vinted-fotos-machen/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/como-hacer-fotos-para-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/faire-des-belles-photos-pour-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/come-fare-foto-per-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/poze-pentru-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/fr/guides/faire-des-belles-photos-pour-vinted/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/gute-vinted-fotos-machen/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/como-hacer-fotos-para-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/faire-des-belles-photos-pour-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/come-fare-foto-per-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/poze-pentru-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/it/guides/come-fare-foto-per-vinted/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/gute-vinted-fotos-machen/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/como-hacer-fotos-para-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/faire-des-belles-photos-pour-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/come-fare-foto-per-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/poze-pentru-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+    </url>
+    <url><loc>https://shelfreadyapp.com/ro/guides/poze-pentru-vinted/</loc><lastmod>2026-12-20</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
+        <xhtml:link rel="alternate" hreflang="de" href="https://shelfreadyapp.com/de/guides/gute-vinted-fotos-machen/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://shelfreadyapp.com/es/guides/como-hacer-fotos-para-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://shelfreadyapp.com/fr/guides/faire-des-belles-photos-pour-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="it" href="https://shelfreadyapp.com/it/guides/come-fare-foto-per-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="ro" href="https://shelfreadyapp.com/ro/guides/poze-pentru-vinted/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://shelfreadyapp.com/guides/vinted-photos/"/>
     </url>
 </urlset>
