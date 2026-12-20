@@ -29,7 +29,7 @@ def store_link(path, campaign=None):
     return campaign_link(campaign)
 CONTACT = "iosallapps@gmail.com"
 DEVELOPER = "Visto Apps, the brand of Darius Cirjan"
-STYLE_VERSION = "20261220a"
+STYLE_VERSION = "20261221a"
 OG_ALTERNATE = {"privacy.html": ["ro_RO"], "terms.html": ["ro_RO"], "ro/privacy.html": ["en_US"], "ro/terms.html": ["en_US"]}
 OG_ALT = ("An amber serum bottle and a cream jar, half on a stone block in leafy light and half on a "
           "clean blush background, next to the words: Take the photo. Skip the studio.")

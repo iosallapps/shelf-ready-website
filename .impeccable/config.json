@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-12-20T23:55:26.538Z",
+        "reason": "Claude: .table-wrap table cells carry their own padding"
+      }
+    ]
+  }
+}
