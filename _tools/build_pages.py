@@ -25,12 +25,12 @@ LEGAL_DIR = os.path.join(SITE_DIR, "_tools", "legal")
 HAND_PAGES = {
     "index.html": (
         "ShelfReady: Product Photos and Background Remover",
-        "Take a photo of what you sell. ShelfReady removes the background and sets it on a clean studio backdrop with a soft shadow. On iPhone, nothing uploaded. Free.",
+        "Take a photo of what you sell. ShelfReady removes the background and sets it on a clean studio backdrop with a soft shadow. All on your iPhone.",
         "",
     ),
     "support.html": (
         "Support | ShelfReady Product Photos",
-        "Help with ShelfReady: removing backgrounds, fixing a cutout, free saves, restoring purchases, managing a subscription, deleting photos and privacy choices.",
+        "Help with ShelfReady: removing backgrounds, fixing a cutout, plans, restoring purchases, managing a subscription, deleting photos and privacy choices.",
         "support.html",
     ),
     "404.html": (
@@ -44,11 +44,11 @@ LEGAL_PAGES = {
     "privacy.html": ("privacy", "en", "Privacy Policy | ShelfReady",
                      "How ShelfReady handles your data. Your product photos are edited on your device and never uploaded. What the ads, analytics and purchases services receive."),
     "terms.html": ("terms", "en", "Terms of Use | ShelfReady",
-                   "The terms for using ShelfReady, the product photo app: free saves, subscriptions, the lifetime purchase, ads and your responsibility for the photos you publish."),
+                   "The terms for using ShelfReady, the product photo app: subscriptions, the lifetime purchase, free trials, ads and your responsibility for the photos you publish."),
     "ro/privacy.html": ("privacy", "ro", "Politica de confidențialitate | ShelfReady",
                         "Cum tratează ShelfReady datele tale. Pozele de produs rămân pe dispozitiv și nu sunt încărcate. Ce primesc serviciile de reclame, statistici și achiziții."),
     "ro/terms.html": ("terms", "ro", "Termeni de utilizare | ShelfReady",
-                      "Termenii de utilizare ShelfReady, aplicația pentru poze de produs: salvări gratuite, abonamente, achiziția pe viață, reclame și pozele publicate."),
+                      "Termenii de utilizare ShelfReady, aplicația pentru poze de produs: abonamente, achiziția pe viață, perioade de probă, reclame și pozele publicate."),
 }
 
 OTHER_LANG = {

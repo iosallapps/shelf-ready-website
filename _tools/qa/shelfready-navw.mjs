@@ -1,6 +1,6 @@
 // Nav overflow check for shelfreadyapp.com: at every width 320..1440 the header row must fit and no page may scroll sideways.
 import puppeteer from "puppeteer-core"; import { serve } from "./serve.mjs";
-const ROOT = "/Users/vladsteph/Developer/ShelfReady-Website"; const PORT = 4894;
+const ROOT = "/Users/vladsteph/Developer/ShelfReady-Website"; const PORT = 4897;
 const pages = ["/", "/support.html", "/guides/", "/guides/etsy-photo-size/", "/ro/guides/", "/ro/guides/poze-pentru-vinted/", "/ro/privacy.html", ...process.argv.slice(2)];
 const server = await serve(ROOT, PORT);
 const br = await puppeteer.launch({ executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", headless: true });
